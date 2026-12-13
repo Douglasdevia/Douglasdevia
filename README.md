@@ -1,16 +1,17 @@
-## Hi there 👋
+# Douglas Martins — Dev & Growth
 
-<!--
-**Douglasdevia/Douglasdevia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Construo, anuncio e automatizo o sistema que traz clientes para a sua empresa.
 
-Here are some ideas to get you started:
+## O que eu faço
+- **Build** — sites, e-commerce, apps e SaaS/MVP
+- **Grow** — Google Ads (+R$ 1,5 milhão gerenciados) e SEO/AEO
+- **Automate** — atendimento no WhatsApp com IA e CRM de leads
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em operação
+- **Grupo Saúde Brasil** — portal de geração de leads para planos de saúde no DF: https://gruposaudebrasil.com
+- **ZapCORR** — CRM e atendimento com IA no WhatsApp: https://zapcorr.com.br
+- **BestSenior** — portal editorial em inglês para o público 45+: https://bestsenior.online
+
+## Contato
+- LinkedIn: https://www.linkedin.com/in/douglasmartins-dev/
+- Instagram: https://www.instagram.com/douglasmartins.dev/
